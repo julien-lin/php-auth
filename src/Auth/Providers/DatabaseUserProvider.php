@@ -125,7 +125,6 @@ class DatabaseUserProvider implements UserProviderInterface
         }
         
         // Rendre la propriété accessible et mettre à jour la valeur
-        $passwordProperty->setAccessible(true);
         $passwordProperty->setValue($user, $hashedPassword);
         
         // Persister les changements via EntityManager

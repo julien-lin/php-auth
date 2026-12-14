@@ -12,7 +12,8 @@
         "roles",
         "permissions",
         "php8",
-        "middleware"
+        "middleware",
+        "php8.5"
     ],
     "homepage": "https://github.com/julien-lin/auth-php",
     "license": "MIT",
@@ -28,9 +29,9 @@
         "source": "https://github.com/julien-lin/auth-php"
     },
     "require": {
-        "php": ">=8.0",
-        "julienlinard/core-php": "^1.0",
-        "julienlinard/doctrine-php": "^1.0"
+        "php": "^8.5",
+        "julienlinard/core-php": "^2.0",
+        "julienlinard/doctrine-php": "^2.0"
     },
     "autoload": {
         "psr-4": {
